@@ -110,3 +110,38 @@ Clipi's existing local-first media-processing design is preserved. Original vide
 ## Licensing and attribution
 
 No open-source license has been selected for this package. Public visibility does not grant permission to redistribute or modify the code. The project owner should confirm source and asset rights and third-party license obligations before public distribution. See [publication checklist](docs/PUBLISHING.md).
+---
+
+## 👨‍💻 About the Developer
+
+<img src="https://github.com/nahiansiam.png" width="110" align="right" alt="Developer profile">
+
+### Nahian Kabir Siam
+
+**Developer & Creator of Clipi**
+
+📍 Bangladesh
+
+Passionate about software development, artificial
+intelligence, automation, and building practical
+technology solutions.
+
+Clipi is an independently developed project designed
+to make intelligent video editing and short-form
+content creation more accessible.
+
+### Connect with Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-nahiansiam-181717?style=for-the-badge&logo=github)](https://github.com/nahiansiam)
+
+---
+
+<div align="center">
+
+### Designed & Developed by Nahian Kabir Siam
+
+**Built with passion, creativity, and technology.**
+
+© 2026 Nahian Kabir Siam — Clipi
+
+</div>
