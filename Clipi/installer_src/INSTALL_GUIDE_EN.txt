@@ -1,0 +1,59 @@
+CLIPI v1.6.2 — PROFESSIONAL WINDOWS INSTALLER
+
+INSTALLATION
+1. Extract the supplied release ZIP.
+2. Double-click installer.exe. This is the only Clipi application installer.
+3. Approve the Windows User Account Control (UAC) prompt.
+4. Follow the Clipi Setup screens and choose the installation folder.
+5. The default location is C:\Program Files\Clipi; a custom folder may be selected.
+6. Review the installation summary and select Install Clipi.
+7. On the completion screen, choose whether to launch Clipi and create a Desktop shortcut.
+8. Select Finish. If enabled, the original Clipi application will launch.
+
+UNINSTALLATION
+1. Open Windows Settings > Apps > Installed Apps and select Clipi > Uninstall,
+   or use the Uninstall Clipi shortcut in the Start Menu.
+2. Approve the Windows UAC prompt.
+3. Confirm that you want to uninstall Clipi.
+4. Wait for the removal progress to complete.
+5. Select Finish on the farewell screen.
+
+The branded uninstaller is embedded inside installer.exe and installed into the
+Clipi folder. A separate uninstaller.exe is not shipped beside installer.exe.
+
+DATA PROTECTION
+The uninstaller removes only files recorded in Clipi's installation manifest,
+application shortcuts, and the Clipi uninstall registration. It does not delete
+%LOCALAPPDATA%\Clipi, user settings, recovery projects, imports, exported videos,
+original media, or files that were not installed by the setup program. The Clipi
+installation folder itself is retained after uninstall, as requested.
+
+REQUIREMENTS
+- Windows 10 version 22H2 (build 19045) or later, 64-bit.
+- Windows administrator approval for installation and removal.
+- No separate Python installation required for end users.
+- The installer itself works offline. Clipi's optional AI features and FFmpeg
+  requirements remain as documented in the Clipi user manual.
+
+PRIVACY
+Clipi's local-first media-processing design is preserved. This installer and
+uninstaller do not upload original videos or audio to a cloud service.
+
+NEW IN CLIPI v1.6.2
+- Multi-track Timeline: separate local video, audio and text tracks with timeline positioning and MP4 rendering.
+- Final Polish: select a compatible track before adding a clip, move clips between tracks of the same type, and preview a selected video clip in the timeline editor.
+- Proxy Editing: create and preview a lightweight local proxy; final exports continue to use the original media.
+- Advanced Subtitle Editor: edit subtitle timing/text and import or export SRT files.
+- Subtitle Sync: transcript-generated timeline text clips are updated after subtitle edits while manual title clips are preserved.
+- Auto Save & Crash Recovery: the current project state is autosaved every 30 seconds and can be restored at next launch.
+- Manual Edit: export the selected In/Out range or render split segments as separate MP4 files.
+- Stability: muted tracks do not extend final timeline export duration; Whisper transcript cache follows the selected local model.
+- AI: optional local semantic transcript ranking and smoother subject continuity; semantic model weights must be supplied locally.
+- Setup & Export: FFmpeg/FFprobe Setup Wizard, real Intel Quick Sync initialization check with CPU fallback, and adjustable H.264 CRF quality.
+- Timeline: track mute/unmute and preview stops at the selected clip's trim-out point.
+
+OPTIONAL SEMANTIC AI
+The compact Windows installer does not bundle the optional transformer runtime or model weights. In a source checkout, install requirements-ai-semantic.txt and select a compatible local zero-shot NLI model folder to enable transcript semantic ranking. Clipi loads that model locally only.
+
+LOCAL DATA
+Autosave and proxy cache files are stored under %LOCALAPPDATA%\Clipi. They are derived project/proxy data, not copies of original media. The uninstaller preserves this per-user folder.

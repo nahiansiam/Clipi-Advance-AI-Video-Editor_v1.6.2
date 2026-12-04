@@ -1,0 +1,6 @@
+# Optional, local-only transcript semantic ranking.
+# Install only when using a locally stored zero-shot NLI model (e.g. BART-MNLI).
+transformers>=4.45,<6
+torch>=2.4,<3
+sentencepiece>=0.2,<1
+safetensors>=0.4,<1

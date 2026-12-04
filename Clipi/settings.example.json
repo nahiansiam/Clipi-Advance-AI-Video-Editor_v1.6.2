@@ -1,0 +1,48 @@
+{
+  "theme": "Black & Neon Orange",
+  "ui_scale": 1.25,
+  "target_clip_seconds": 20,
+  "reel_count": 20,
+  "export_aspect_ratio": "9:16",
+  "export_resolution": "1080p",
+  "vertical_mode": "blur_fill",
+  "audio_enhance": true,
+  "audio_profile": {
+    "noise_reduction": false,
+    "voice_clarity": true,
+    "loudness_balance": true,
+    "gain_db": 0.0
+  },
+  "whisper_model_path": "",
+  "transcribe_enabled": true,
+  "auto_voice_text": true,
+  "burn_captions": true,
+  "default_caption_style": "Karaoke",
+  "speech_language": "auto",
+  "default_text_animation": {
+    "name": "Pop In",
+    "effect": "pop_in",
+    "category": "In",
+    "duration_ms": 450,
+    "intensity": 1.0
+  },
+  "watermark_cleanup_enabled": false,
+  "watermark_cleanup_source": "",
+  "watermark_region": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+  },
+  "video_profile": {
+    "denoise": true,
+    "color": true,
+    "sharpen": true,
+    "sharpen_amount": 0.55
+  },
+  "display_mode": "Full Screen",
+  "ffmpeg_bin_dir": "",
+  "semantic_model_path": "",
+  "semantic_highlights_enabled": false,
+  "export_quality_crf": 18
+}

@@ -1,0 +1,5 @@
+# Optional offline speech-to-text engine. Install only when you want local captions.
+faster-whisper>=1.1,<2
+av>=11,<19  # faster-whisper 1.2.x passes metadata_errors; PyAV 19 removed it
+
+huggingface-hub>=0.23,<1

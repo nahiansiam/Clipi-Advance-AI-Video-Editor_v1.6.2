@@ -1,0 +1,4 @@
+# Existing optional local AI environment. Do not reinstall unless you explicitly need it.
+numpy==2.5.5
+openvino==2026.4.1
+openvino-telemetry==2025.2.0
